@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simul|Desarrollo de Software, E-commerce y Apps a medida</title>
+  <meta name="keywords" content="Desarrollo web, E-commerce, Software personalizado,Agencia digital, Tienda en Linea, Simul, Bucaramanga, Aplicaciones web">
+  <meta name="description" content="Creamos soluciones digitales como sitios web, software a medida y tiendas online para emprendedores y empresas de Bucaramanga-Colombia.">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./css/styles.css" />
+  <meta property="og:title" content="Simul | Soluciones Digitales Personalizadas">
+<meta property="og:description" content="Desarrollo Web, E-commerce, Software a medida y más. Potencia tu negocio con tecnología.">
+<meta property="og:image" content="img/desarrolo-software.png"> <!-- reemplazá por una imagen real de portada -->
+<meta property="og:url" content="https://www.simulagency.com">  
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(enlace => {
+    enlace.addEventListener('click', function (e) {
+      e.preventDefault();
+      const destino = document.querySelector(this.getAttribute("href"));
+      if (destino) {
+        window.scrollTo({
+          top: destino.offsetTop,
+          behavior: "smooth"
+        });
+      }
+    });
+  });
+</script>
+
+
+
+  <nav class="navbar">
+  <div class="navbar__container">
+    <a href="#inicio" class="navbar__logo"> 
+      <img src="./img/banner.png" alt="Simul" />
+    </a>
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <ul class="navbar__menu" id="navbar-menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#paquetes">Paquetes</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#tecnologias">Tecnologías</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#cotizacion">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+<script>
+  window.addEventListener('scroll', () => {
+    const navbar = document.querySelector('.navbar');
+    if (window.scrollY > 10) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+</script>
+
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const menu = document.getElementById("navbar-menu");
+
+  toggle.addEventListener("click", () => {
+    menu.classList.toggle("active");
+  });
+
+  // Opcional: cerrar menú al hacer clic en un enlace
+  document.querySelectorAll('.navbar__menu a').forEach(link => {
+    link.addEventListener('click', () => {
+      menu.classList.remove('active');
+    });
+  });
+</script>
+
+<body>
+  <!-- Fondo de partículas -->
+  <div id="tsparticles"></div>
+  <!-- Hero principal -->
+  <header class="hero" id="inicio">
+    <div class="hero__content">
+     
+      <h1>Transformamos ideas en <span class="highlight">soluciones digitales</span></h1>
+      <p>En Simul creemos en el poder de las ideas cuando se construyen juntos. Acompañamos a emprendedores en cada paso de su viaje.</p>
+      <a href="https://wa.me/573212459413?text=Hola%2C%20quiero%20información%20sobre%20servicios%20de%20Simul." target="_blank" class="btn">Hablemos →</a>
+    </div>
+    <div class="hero__image">
+  <div class="hero__card">
+    <img src="./img/IDEA.png" alt="desarollo web" />
+  </div>
+</div>
+  </header>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+  <script src="./css/particles.js"></script>
+  
+
+  <!-- Servicios -->
+ <section id="servicios" class="servicios">
+  <div class="servicios__header">
+    <h2><span>Nuestros</span> Servicios</h2>
+    <p>Ofrecemos soluciones tecnológicas integrales para impulsar tu negocio al siguiente nivel</p>
+  </div>
+
+  <div class="servicios__grid">
+    <div class="card">
+      <div class="icon bg-violet"><span>«»</span></div>
+      <h3>Desarrollo Web</h3>
+      <p>En un mundo donde la primera impresión es digital, tu sitio web es tu carta de Presentación. Creamos sitios web modernos, rápidos y adaptados a todos los dispositivos, pensados para que tus clientes digan Wow desde el primer clic..</p>
+      
+    </div>
+
+    <div class="card">
+      <div class="icon bg-orange"><span>🛒</span></div>
+      <h3>E-Commerce</h3>
+      <p>¿Imaginas tener un negocio que no duerme? Diseñamos tiendas online que no solo se ven increíbles, sino que venden desde el primer producto hasta el checkout. Creamos plataformas de e-commerce seguras, intuitivas y optimizadas.</p>
+    
+    </div>
+
+    <div class="card">
+      <div class="icon bg-blue"><span>🔧</span></div>
+      <h3>Software a la medida</h3>
+      <p>Cada negocio es diferente y tus necesidades no caben en un papel. Convertimos tus procesos, ideas y modelos de negocio en herramientas Digitales hechas 100% a tu medida. Desarrollamos software a la medida que se adapta a ti, no al revés.</p>
+      
+    </div>
+
+    <div class="card">
+      <div class="icon bg-green"><span>📈</span></div>
+      <h3>Análisis y Optimización Web</h3>
+      <p>Tener una web es solo el comienzo. Lo importante es que funcione, atraiga y convierta. Analizamos tu sitio para detectar qué mejorar. Desde el rendimiento hasta el posicionamiento SEO, te entregamos un diagnóstico completo con acciones claras para que tu web rinda como debe.</p>
+      
+    </div>
+
+    <div class="card">
+      <div class="icon bg-purple"><span>📋</span></div>
+      <h3>Consultoría en Tecnología</h3>
+      <p>El camino digital está lleno de opciones... y tomar la equivocada puede costarte tiempo y dinero. Te ayudamos a elegir con estrategia, no con intuición. Analizamos la necesidad de tu negocio, evaluamos las mejores herramientas, tecnologías y plataformas para tu proyecto.</p>
+      
+    </div>
+
+    <div class="card">
+      <div class="icon bg-orange"><span>🛠️</span></div>
+      <h3>Soporte Técnico</h3>
+      <p>Si tienes algún problema técnico en tu negocio con algún equipo de cómputo, impresora, Internet, y no tienes personal o no quieres contratarlo directamente. Nosotros te prestamos servicio técnico a domicilio, contáctanos por nuestros canales de WhatsApp y Correo. </p>
+      
+    </div>
+  </div>
+</section>
+
+
+<!-- paquetes -->
+
+<section id="paquetes" class="paquetes">
+  <div class="paquetes__header">
+    <h2><span>Paquetes Web</span> a tu <span class="text-gradient">medida</span></h2>
+    <p>Elige el plan que mejor se adapta a las necesidades de tu negocio.</p>
+  </div>
+
+  <div class="paquetes__grid">
+    <!-- Paquete 1 -->
+    <div class="paquete">
+      <h3 class="title text-violet">Tu presencia Online</h3>
+      <p>Ideal para emprendedores que recién comienzan su negocio.</p>
+      <ul>
+        <li> 1 página principal tipo landing page.</li>
+        <li> Diseño responsive (móvil, escritorio).</li>
+        <li> Integración con redes sociales.</li>
+        <li> Formulario de contacto.</li>
+        <li> Hosting y dominio por un año, gratis.</li>
+        <li> Tiempo de entrega: 8-10 días hábiles.</li>
+      </ul>
+      <a href="https://wa.me/573212459413?text=Hola%2C%20quiero%20comprar%20paquete%20web%20tu%20presencia%20Online.%20Gracias." target="_blank" class="btn">¡ Lo quiero !</a>
+    </div>
+
+    <!-- Paquete 2 (más vendido) -->
+    <div class="paquete paquete--destacado">
+      <span class="badge">Más vendido</span>
+      <h3 class="title text-orange">Tu Marca Digital</h3>
+      <p>Para emprendedores que ya tienen una idea clara y quieren crecer online.</p>
+      <ul>
+        <li> Todo lo del paquete anterior más:</li>
+        <li> Hasta 5 páginas internas (Inicio, Nosotros, Servicios).</li>
+        <li> Blog básico administrable.</li>
+        <li> Integración con WhatsApp.</li>
+        <li> Optimización básica para SEO.</li>
+        <li> Certificado SSL un año, gratis.</li>
+        <li> Tiempo de entrega: 15-20 días hábiles.</li>
+      </ul>
+      <a href="https://wa.me/573212459413?text=Hola%2C%20quiero%20comprar%20paquete%20web%20tu%20Marca%20Digital.%20Gracias." target="_blank" class="btn">¡ Lo quiero !</a>
+    </div>
+
+    <!-- Paquete 3 -->
+    <div class="paquete">
+      <h3 class="title text-blue">Negocio Digital Completo</h3>
+      <p>Perfecto para emprendedores que ya tienen todo claro.</p>
+      <ul>
+        <li> Todo lo del paquete anterior más:</li>
+        <li> Diseño personalizado (según modelo de negocio).</li>
+        <li> Área de administración de contenido.</li>
+        <li> Chat en vivo o WhatsApp Business.</li>
+        <li> Capacitación de administración.</li>
+        <li> Integración con herramientas de analítica.</li>
+        <li> Soporte prioritario.</li>
+        <li> Tiempo de entrega: 30-35 días hábiles.</li>
+      </ul>
+      <a href="https://wa.me/573212459413?text=Hola%2C%20quiero%20comprar%20paquete%20web%20Negocio%20Digital%20Completo.%20Gracias." target="_blank" class="btn">¡ Lo quiero !</a>
+    </div>
+  </div>
+</section>
+
+<!-- Paquete Ecommerce -->
+
+<section id="paquetes-ecommerce" class="paqueteseco">
+  <div class="paquetes__header">
+    <h2><span>Paquetes</span> <span class="text-gradient">E-Commerce</span></h2>
+    <p>Todo lo que necesitas para vender en línea, adaptado a tu negocio.</p>
+  </div>
+
+  <div class="paquetes__grid">
+    <!-- Paquete 1 -->
+    <div class="paquete paquete--con-icono">
+      <div class="paquete__icon bounce">
+        <img src="./img/Cart.png" alt="Icono carrito" />
+      </div>
+      <h3>Comienza a Vender</h3>
+      <ul>
+        <li> Tienda básica hasta 30 productos.</li>
+        <li> Responsive (móvil, PC).</li>
+        <li> Carrito de compras.</li>
+        <li> Integración con WhatsApp.</li>
+        <li> Hosting, dominio y certificado SSL un año, gratis.</li>
+        <li> Tiempo de entrega: 8–15 días hábiles.</li>
+      </ul>
+      <a href="https://wa.me/573212459413?text=Hola%2C%20quiero%20comprar%20paquete%20E-Commerce%20comienza%20a%20vender.%20Gracias. " target="_blank"  class="btn purple"><span>🛒</span> Solicitar este paquete</a>
+    </div>
+
+    <!-- Paquete 2 -->
+    <div class="paquete paquete--con-icono">
+      <div class="paquete__icon bounce">
+        <img src="./img/Retail.png" alt="Icono carrito" />
+      </div>
+      <h3>Negocio Establecido</h3>
+      <ul>
+        <li>Tienda hasta 60 productos.</li>
+        <li> Diseño personalizado según el negocio.</li>
+        <li> Filtros, búsqueda y categorías.</li>
+        <li> Panel de administración (stock, pedidos).</li>
+        <li> Soporte técnico por 15 días.</li>
+        <li> Tiempo de entrega: 15–20 días hábiles.</li>
+      </ul>
+      <a href="https://wa.me/573212459413?text=Hola%2C%20quiero%20comprar%20paquete%20E-Commerce%20Negocio%20Establecido%20Gracias."   target="_blank"   class="btn purple"><span>🛒</span> Solicitar este paquete</a>
+    </div>
+
+    <!-- Paquete 3 -->
+    <div class="paquete paquete--con-icono">
+      <div class="paquete__icon bounce">
+        <img src="./img/bag.png" alt="Icono carrito" />
+      </div>
+      <h3>Escala tu Marca</h3>
+      <ul>
+        <li> Productos ilimitados.</li>
+        <li> Diseño a la medida.</li>
+        <li> Multilenguaje y multicurrency.</li>
+        <li> Facebook Shop, Instagram Shopping.</li>
+        <li> Automatización de correos.</li>
+        <li> Analytics, pixel de Facebook.</li>
+        <li> Soporte por 2 meses.</li>
+        <li>Tiempo de desarrollo: 30–35 días hábiles.</li>
+      </ul>
+      <a href="https://wa.me/573212459413?text=Hola%2C%20quiero%20comprar%20paquete%20E-Commerce%20Escala%20tu%20Marca%20Gracias."   target="_blank"   class="btn purple"><span>🛒</span> Solicitar este paquete</a>
+    </div>
+  </div>
+</section>
+
+<!-- Proyectos -->
+
+<section class="proyectos-simples" id="proyectos">
+  <h2 class="titulo-proyectos">Proyectos <span class="text-gradient">Destacados</span></h2>
+  <p class="descripcion-general">Conoce algunos de nuestros casos de éxito y cómo hemos ayudado a nuestros clientes a alcanzar sus objetivos.</p>
+
+  <div class="proyectos-grid">
+    <!-- Card 1 -->
+    <div class="card-proyecto">
+      <img src="img/greta.png" alt="Tienda virtual-Bucaramanga">
+      <div class="contenido">
+        <h3>Greta Style</h3>
+        <p>Un emprendimiento en Bucaramanga de ropa femenina, su creadora quería un E-commerce ligero y sencillo para mostrar sus productos. Se integraron métodos de pago en línea, manejo de inventario y pedidos, chat de WhatsApp.</p>
+         <div class="tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+    </div>
+        <a href="https://gretastyle.com.co/" target="_blank">Visitar proyecto</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card-proyecto">
+      <img src="img/asopadres.png" alt="Pagina web-Colegio">
+      <div class="contenido">
+        <h3>Asopadres GAF</h3>
+        <p>Pagina para la Asociación de padres de familia, para mostrar sus actividades, eventos y noticias.</p>
+          <div class="tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+    </div>
+        <a href="https://asopadresgaf.com.co/" target="_blank">Visitar proyecto</a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card-proyecto">
+      <img src="img/orbit.png" alt="Aplicacion web">
+      <div class="contenido">
+        <h3>Gestor de Tareas</h3>
+        <p>Una Aplicacion Web que permite gestionar tareas pesonales y de Proyectos..</p>
+              <div class="tags">
+      <span>Node.js</span>
+      <span>Express</span>
+      <span>JavaScript</span>
+      <span>MongoDB</span>
+      <span>React</span>
+    </div>
+        <a href="https://task-manager-ten-rose-74.vercel.app/login" target="_blank">Visitar Proyecto</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Tecnologias -->
+
+<section class="seccion-tecnologias" id="tecnologias">
+
+  <div class="titulo-seccion">
+  <h2 class="titulo-degradado">Nuestras Tecnologias</h2>
+  <p class="subtitulo">Usamos las ultimas Tecnologias en el Desarrollo de Software</p>
+</div>
+  
+
+  <div class="card-grid">
+    <div class="tech react">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+      <p>React</p>
+    </div>
+    <div class="tech node">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="NodeJS">
+      <p>NodeJS</p>
+    </div>
+    <div class="tech html">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+      <p>HTML</p>
+    </div>
+    <div class="tech css">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+      <p>CSS</p>
+    </div>
+    <div class="tech js">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+      <p>JavaScript</p>
+    </div>
+    <div class="tech sql">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="SQL">
+      <p>SQL</p>
+    </div>
+    <div class="tech mongo">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+      <p>MongoDB</p>
+    </div>
+    <div class="tech mongo">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg">
+      <p>Express</p>
+    </div>
+  </div>
+</section>
+
+<!--Blog -->
+
+<section class="seccion-blog" id="blog">
+  <h2 class="titulo-degradado">Últimos Artículos</h2>
+  <p class="subtitulo-blog">Consejos, novedades y tendencias del mundo digital para potenciar tu proyecto</p>
+
+  <div class="blog-grid">
+    <!-- Artículo 1 -->
+    <div class="blog-card">
+      <img src="./img/SHOP.png" alt="Eccommerce">
+      <div class="contenido">
+        <h3>¿Por qué tu negocio necesita una tienda online?</h3>
+        <p>Descubre cómo un e-commerce puede ayudarte a vender 24/7 y expandir tu alcance.</p>
+        <a href="articulo1.html" >Leer más</a>
+      </div>
+    </div>
+
+    <!-- Artículo 2 -->
+    <div class="blog-card">
+      <img src="./img/ERROR.png" alt="Pagina web">
+      <div class="contenido">
+        <h3>5 errores comunes al crear una página web</h3>
+        <p>Evita estos errores al construir tu presencia digital y asegúrate de tener un sitio efectivo.</p>
+        <a href="articulo2.html">Leer más →</a>
+      </div>
+    </div>
+
+    <!-- Artículo 3 -->
+    <div class="blog-card">
+      <img src="./img/SEO-bro.png" alt="Artículo 3">
+      <div class="contenido">
+        <h3>¿Qué es SEO y cómo mejora tu visibilidad?</h3>
+        <p>Te explicamos cómo posicionarte en Google y atraer más visitas de manera orgánica.</p>
+        <a href="articulo3.html">Leer más →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Contacto -->
+<section class="cotizacion" id="cotizacion">
+  <h2 class="titulo">Contacto & Cotización</h2>
+  <p class="subtitulo">Cuéntanos sobre tu proyecto y te enviaremos una propuesta a la medida.</p>
+
+  <div class="cotizacion-grid">
+    <!-- Formulario -->
+   <form class="form-cotizacion" action="https://formspree.io/f/xbloknld" method ="POST">
+
+    <div class="grid-campos">
+    <div class="campo">
+      <label>Nombre completo</label>
+      <input type="text" name="nombre" placeholder="Ej. Juan Pérez" required />
+    </div>
+    <div class="campo">
+      <label>Correo electrónico</label>
+      <input type="email" name="correo" placeholder="ejemplo@correo.com" required />
+    </div>
+    <div class="campo">
+      <label>Teléfono</label>
+      <input type="text" name="telefono" placeholder="+57 300 1234567" required />
+    </div>
+    <div class="campo">
+      <label>Servicio requerido</label>
+      <select name="servicio" required>
+        <option disabled selected>Selecciona uno</option>
+        <option>Desarrollo Web</option>
+        <option>E-commerce</option>
+        <option>Software a medida</option>
+        <option>Consultoria</option>
+        <option>Soporte Tecnico</option>
+        <option>Otros</option>
+      </select>
+    </div>
+    <div class="campo campo-full">
+      <label>Presupuesto estimado</label>
+      <input type="text" name="presupuesto" placeholder="Ej. $1,000 – $3,000" />
+    </div>
+    <div class="campo campo-full">
+      <label>Descripción del proyecto</label>
+      <textarea name="mensaje" placeholder="Cuéntanos los detalles…" rows="5" required></textarea>
+    </div>
+  </div>
+
+  <div class="boton-envio">
+    <button type="submit">Enviar solicitud</button>
+  </div>
+</form>
+
+
+    <!-- Información lateral -->
+    <div class="info-contacto">
+      <h3>Información de contacto</h3>
+      <div class="item">
+        <span class="icono">📨</span>
+        <div>
+          <strong>Correo</strong>
+          <p>serviciocliente@simulagency.com</p>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icono">📱</span>
+        <div>
+          <strong>Whatsapp</strong>
+          <p>+57 3212459413</p>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icono">📍</span>
+        <div>
+          <strong>Ubicacion</strong>
+          <p>Bucaramanga, Bogotá</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+
+<footer class="footer">
+  <div class="footer-contenido">
+    <!-- Logo y descripción -->
+    <div class="footer-col brand">
+      <img src="./img/banner.png" alt="Simul logo" class="logo-footer" />
+      <p>Transformamos ideas en soluciones digitales innovadoras que impulsan el crecimiento de tu negocio.</p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fas fa-share-alt"></i></a>
+        
+      </div>
+    </div>
+
+    <!-- Enlaces -->
+    <div class="footer-col">
+      <h4>Servicios</h4>
+      <ul>
+        <li><a href="#">Desarrollo Web</a></li>
+        <li><a href="#">E-commerce</a></li>
+        <li><a href="#">Consultoría IT</a></li>
+        <li><a href="#">Software a la Medida</a></li>
+      </ul>
+      <p>© 2025 Simul. Todos los derechos reservados. Hecho con pasión por Simul.</p>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+
+  <a href="https://wa.me/573212459413?text=Hola%2C%20me%20interesa%20cotizar%20servicios%20de%20Simul" 
+   class="btn-whatsapp" target="_blank" aria-label="Contáctanos por WhatsApp">
+  <i class="fab fa-whatsapp" style="color:white; font-size:48px;"></i>
+  <span class="burbuja-wa">Hablemos de Software</span>
+</a>
+
+ 
+</footer>
+</body>
+</html>
+
+

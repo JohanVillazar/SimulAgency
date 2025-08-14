@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset 
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://www.simulagency.com/</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://www.simulagency.com/#servicios</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://www.simulagency.com/#paquetes</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.simulagency.com/#proyectos</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.simulagency.com/#tecnologias</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
+    <loc>https://www.simulagency.com/#blog</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
+    <loc>https://www.simulagency.com/#cotizacion</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Artículos de blog individuales -->
+  <url>
+    <loc>https://www.simulagency.com/articulo1.html</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://www.simulagency.com/articulo2.html</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://www.simulagency.com/articulo3.html</loc>
+    <lastmod>2024-05-10</lastmod>
+    <priority>0.70</priority>
+  </url>
+
+</urlset>
